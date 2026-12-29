@@ -36,7 +36,7 @@ if (topsBox) topsBox.innerHTML = TOPPERS.map(t =>
 
 /* 🖼️ GALLERY: isi folder mein G1 ... G32 photos (jpg/png/jpeg/webp kuch bhi chalega).
    Photos kam ya zyada hon to GALLERY_COUNT badlo. Pehle SHOW_FIRST photos dikhti hain, baaki "Show more" se. */
-const GALLERY_COUNT = 32, SHOW_FIRST = 12;
+const GALLERY_COUNT = 30, SHOW_FIRST = 12;
 const galBox = document.getElementById('gallery-grid');
 if (galBox) {
   galBox.innerHTML = Array.from({ length: GALLERY_COUNT }, (_, i) =>
